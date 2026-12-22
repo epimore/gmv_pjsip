@@ -151,6 +151,7 @@ checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 [[package]]
 name = "base"
 version = "0.2.0"
+source = "git+https://github.com/epimore/pigs.git?rev=5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc#5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc"
 dependencies = [
  "aes 0.7.5",
  "aes-gcm",
@@ -312,6 +313,7 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 [[package]]
 name = "cfg_lib"
 version = "0.1.0"
+source = "git+https://github.com/epimore/pigs.git?rev=5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc#5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc"
 dependencies = [
  "cfg_macro",
  "clap",
@@ -321,6 +323,7 @@ dependencies = [
 [[package]]
 name = "cfg_macro"
 version = "0.1.0"
+source = "git+https://github.com/epimore/pigs.git?rev=5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc#5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -435,6 +438,7 @@ checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
 [[package]]
 name = "constructor"
 version = "0.2.0"
+source = "git+https://github.com/epimore/pigs.git?rev=5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc#5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -634,6 +638,7 @@ dependencies = [
 [[package]]
 name = "exception"
 version = "0.1.0"
+source = "git+https://github.com/epimore/pigs.git?rev=5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc#5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc"
 dependencies = [
  "anyhow",
  "thiserror",
