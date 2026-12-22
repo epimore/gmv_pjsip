@@ -636,7 +636,6 @@ name = "exception"
 version = "0.1.0"
 dependencies = [
  "anyhow",
- "log",
  "thiserror",
 ]
 
@@ -841,7 +840,6 @@ version = "0.1.0"
 dependencies = [
  "bindgen",
  "cc",
- "libc",
  "pkg-config",
 ]
 

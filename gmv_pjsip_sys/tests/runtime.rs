@@ -6,7 +6,8 @@ use std::sync::Mutex;
 use std::time::{Duration, Instant};
 
 use gmv_pjsip_sys::{
-    gmv_sip_abi_version, gmv_sip_event_t, gmv_sip_received_packet_t, gmv_sip_runtime_complete_send,
+    gmv_sip_abi_version, gmv_sip_event_t, gmv_sip_received_packet_t, gmv_sip_registered_source_t,
+    gmv_sip_runtime_allow_registered_source, gmv_sip_runtime_complete_send,
     gmv_sip_runtime_config_init, gmv_sip_runtime_config_t, gmv_sip_runtime_create,
     gmv_sip_runtime_destroy, gmv_sip_runtime_poll, gmv_sip_runtime_receive_packet,
     gmv_sip_runtime_start, gmv_sip_runtime_stop, gmv_sip_runtime_t, gmv_sip_send_completion_t,
@@ -151,6 +152,21 @@ fn runtime_injects_udp_and_completes_async_send() {
     let _guard = TEST_LOCK.lock().expect("lock runtime tests");
     let state = CallbackState::new();
     let runtime = create_started(&state);
+
+    let source = gmv_sip_registered_source_t {
+        size: mem::size_of::<gmv_sip_registered_source_t>() as u32,
+        version: GMV_SIP_ABI_VERSION,
+        transport: TRANSPORT_UDP as i32,
+        device_id: view(b"test"),
+        remote_address: view(REMOTE_ADDRESS),
+        registration_call_id: view(b""),
+        registration_cseq: 0,
+    };
+    // SAFETY: The runtime is started and all source views point to static bytes.
+    assert_eq!(
+        unsafe { gmv_sip_runtime_allow_registered_source(runtime, &source) },
+        0
+    );
 
     static OPTIONS: &[u8] = b"OPTIONS sip:127.0.0.1:5060 SIP/2.0\r\n\
 Via: SIP/2.0/UDP 127.0.0.1:40000;branch=z9hG4bK-sys;rport\r\n\
