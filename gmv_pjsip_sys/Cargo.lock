@@ -256,3 +256,27 @@ name = "windows-link"
 version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+
+[[patch.unused]]
+name = "gmv_pjsip"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "base"
+version = "0.2.0"
+
+[[patch.unused]]
+name = "base_db"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "base_mqtt"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "base_rpc"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "sys_metrics"
+version = "0.1.0"
