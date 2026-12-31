@@ -15,7 +15,7 @@ name = "native_runtime"
 required-features = ["test-helpers"]
 
 [dependencies]
-base = { git = "https://github.com/epimore/pigs.git", rev = "5a82a0e8b9d14a74ba8b7c33a4f0a6ab156ae9bc", features = ["net"] }
+base = { git = "https://github.com/epimore/pigs.git", rev = "ce2dd15bd7d8e8cca01ba895237b8de511acfafa", features = ["net"] }
 
 encoding_rs = "0.8"
 gmv_pjsip_sys = { path = "gmv_pjsip_sys" }
